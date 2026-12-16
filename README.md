@@ -1,43 +1,53 @@
 ## Hi, I'm Hammad 👋
 
-**Full-stack developer in Oslo** — TypeScript from React interfaces to Node.js services and PostgreSQL. I plan before I build, keep business rules small and testable, and ship through pull requests with tests in CI. I use Claude Code every day and review AI-written code like any other pull request.
+**Full-stack developer in Oslo.** I build software people use every day, mainly in TypeScript with React, Next.js, Node.js and PostgreSQL. I plan before I build, keep business rules small and testable, and ship through pull requests with tests in CI. I use Claude Code every day and review what it writes like any other pull request.
 
 📄 [Portfolio](https://hammad-portfolio-site.netlify.app/) · 💼 [LinkedIn](https://www.linkedin.com/in/hammad-khan-dev) · ✉️ [Email](mailto:hammadniazi991@gmail.com)
 
 ---
 
-### 🔧 What I'm working on
+### 🔧 In daily use
 
-**Full-stack developer (apprenticeship) at [Marriage4Life](https://marriage4life.app)** — sole developer on two internal services (private repos, happy to walk through them in an interview):
+Three systems I built are in daily use. Their code is private, and I'm happy to walk through it in an interview.
 
-- **Sophia, customer AI agent — live on five channels since November 2026.** One TypeScript service and one shared prompt replaced five separate n8n workflows. Sophia answers customers on WhatsApp, Instagram, website chat, office chat and email, and books and manages consultations through the company's API with Claude tool use. Shadow mode first, more than 250 tests including replays of masked real conversations, and the old agents on standby as a one-line rollback.
-- **Consultant Monitoring Agent — in production since October 2026.** Reads consultant activity from the CRM, scores each working day, and sends managers daily and weekly reports plus live WhatsApp alerts. Rules are pure functions, alerts are claimed in the database before sending so none goes out twice, and it runs in Docker with its own PostgreSQL, CI and a watchdog.
+**Full-stack developer (apprenticeship) at [Marriage4Life](https://marriage4life.app)**
 
-`TypeScript` `Node.js` `Fastify` `PostgreSQL` `Prisma` `Docker` `Claude API` `Vitest`
+- **Sophia, customer AI agent, live since November 2026.** One TypeScript service replaced five separate n8n workflows. It answers customers on WhatsApp, Instagram, website chat, office chat and email, and books, moves and cancels consultations through the company's API with Claude tool use. It ran in shadow mode before launch and has more than 250 tests, including replays of real conversations with personal data masked. Two of the old workflows are switched off and three are kept as a quick rollback.
+- **Consultant monitoring service, in production since October 2026.** Scores each consultant's working day from CRM data and sends managers a daily report with a short AI-written note, plus weekly reports and a WhatsApp reminder after 20 minutes of inactivity. Each rule is a small, tested function, the service can only read the CRM, and every alert is recorded before it is sent, so none goes out twice. It runs in Docker on a Hetzner server.
+
+**Freelance full-stack developer for a Norwegian law firm**
+
+- **Advokatsystem, in daily use.** A case, time and billing system that replaced the firm's old practice-management software. It covers cases, time tracking, invoices and credit notes with KID, client funds, documents and reports, in Norwegian and English. Issued invoices can't be changed, invoice numbers have no gaps, and client funds can never go below zero, with a database trigger as a second check. Windows (Active Directory) login, access control per case, encrypted nightly backups and more than 330 tests.
+
+`TypeScript` `Next.js` `Node.js` `Fastify` `PostgreSQL` `Prisma` `Docker` `Claude API` `Vitest`
 
 ---
 
-### 🚀 Featured projects
+### 🚀 Projects you can open
 
-| Project                                                                                                                                                    | What it shows                                                                                                                                                                                   | Stack                                                     |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------- |
-| **[Strømpris](https://github.com/Hammadniazi/strompris-dashboard)** · [live](https://strompris-dashboard.vercel.app/)                                      | Live Norwegian electricity prices and what you actually pay after VAT, markup and grid rent. Zod at the API boundary, a daylight-saving bug caught in review and covered by tests, WCAG 2.1 AA. | React 19 · TypeScript · TanStack Query · Zod · Playwright |
-| **[InterviewAI Simulator](https://github.com/Hammadniazi/interview-preparation-simulater)** · [live](https://interviews-preparation-simulater.vercel.app/) | Upload a CV, answer role-specific questions, get each answer scored across four dimensions in real time. Model output validated against typed contracts.                                        | Next.js · TypeScript · Supabase · Groq                    |
-| **[StudyGenie AI](https://github.com/Hammadniazi/StudyGenie-AI)** · [live](https://study-genie-ai-sage.vercel.app/)                                        | One uploaded PDF becomes summaries, flashcards, quizzes and study plans.                                                                                                                        | Next.js · TypeScript · Supabase · Gemini                  |
-| **[Holidaze](https://github.com/Hammadniazi/holidaze-booking-app)** · [live](https://holidazebooking.vercel.app/)                                          | Booking platform with two user roles, designed in Figma and built as an accessible component library. Playwright and Vitest tests.                                                              | React · TypeScript · Tailwind CSS                         |
+| Project | What it shows | Stack |
+| --- | --- | --- |
+| **[Strømpris](https://github.com/Hammadniazi/strompris-dashboard)** · [live](https://strompris-dashboard.vercel.app/) | Live Norwegian electricity prices and what a household actually pays after VAT, markup and grid rent. Zod at the API boundary, a daylight-saving bug caught in review and covered by tests, WCAG 2.1 AA. | React 19 · TypeScript · TanStack Query · Zod · Playwright |
+| **[Holidaze](https://github.com/Hammadniazi/holidaze-booking-app)** · [live](https://holidazebooking.vercel.app/) | Booking platform with two user roles, designed in Figma first. More than 140 unit tests, Playwright end-to-end tests and CI on every pull request. | React 19 · TypeScript · TanStack Router · Zod · Tailwind CSS |
+| **[InterviewAI Simulator](https://github.com/Hammadniazi/interview-preparation-simulater)** · [live](https://interviews-preparation-simulater.vercel.app/) | Pick a role and level, answer ten questions by typing or speaking, and get each answer scored on four dimensions, then a four-week study plan. It can also suggest questions from your own CV. | Next.js · TypeScript · Supabase · Groq |
+| **[StudyGenie AI](https://github.com/Hammadniazi/StudyGenie-AI)** · [live](https://study-genie-ai-sage.vercel.app/) | One uploaded PDF becomes a summary, flashcards, a practice quiz and a study plan. | Next.js · TypeScript · Supabase Auth · Gemini |
+
+**Also built:** a remote MCP server on Cloudflare Workers that works as a custom connector in Claude and ChatGPT. It has OAuth 2.1 sign-in with Better Auth and D1, so each user and company only sees its own data, and 55 automated tests.
 
 ---
 
 ### 🧰 Toolbox
 
-- **Languages:** TypeScript · JavaScript · SQL · HTML · CSS
-- **Frontend:** React · Next.js · Vite · TanStack Query · Tailwind CSS · Figma · WCAG 2.1 AA
-- **Backend & data:** Node.js · Fastify · Express · PostgreSQL · Prisma · Supabase · Docker
-- **AI:** Claude Code · Claude API · n8n · Groq · Gemini
-- **Quality:** Vitest · Playwright · Testing Library · GitHub Actions
+- **Languages:** TypeScript · JavaScript · SQL · Python · HTML · CSS
+- **Frontend:** React · Next.js · Vite · TanStack Query · Tailwind CSS · Recharts · Zod
+- **Backend:** Node.js · Fastify · Express · Hono · REST APIs · webhooks · PostgreSQL with Prisma · Supabase · Cloudflare Workers · job queues
+- **AI:** Claude API with tool use · MCP (remote servers, Streamable HTTP) · n8n · Groq and Gemini APIs
+- **AI tools:** Claude Code · my own Claude Skills · custom connectors in Claude and ChatGPT · an issue-to-pull-request agent loop
+- **Testing and DevOps:** Vitest · Playwright · Testing Library · GitHub Actions · Docker
+- **Design and process:** Figma · WCAG 2.1 AA · Git · code review · Azure DevOps Boards
 
 ---
 
-🎓 BS Computer Engineering (COMSATS) · Front-End Development, 2 years (Noroff, 120 ECTS) · Agentic AI Architect programme (Panaversity, in progress)
+🎓 BS Computer Engineering, COMSATS University Islamabad (recognised by NOKUT) · Front-End Development, two years, Noroff (120 ECTS) · Agentic AI Architect programme, Panaversity (in progress)
 
-🛢️ Before software: 5 years as a Data Acquisition Engineer in oil & gas — data quality on live systems, in international crews.
+🛢️ Before software: five years as a data acquisition engineer in oil and gas, responsible for data quality in multinational crews.
